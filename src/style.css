@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
+
+  /* الألوان المخصصة */
+  --color-forest: #1d4533;
+  --color-cream: #f7eae0;
+  --color-peach: #f9d2ba;
+  --color-espresso: #5e3122;
+  --color-card: #fffaf5;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-espresso);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* إخفاء زر المسح الافتراضي في حقل البحث */
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}

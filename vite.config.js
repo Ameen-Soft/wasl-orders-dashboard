@@ -6,8 +6,8 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
   ],
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
-  },
+  // devtools: {
+  //   // Remove this `apply` property to enable devtools for build as well
+  //   apply: 'serve',
+  // },
 })
